@@ -9,8 +9,6 @@
 
 <div align="center">
   <img src="./assets/badges/csharp.svg" alt="C#" />
-  <img src="./assets/badges/dotnet.svg" alt=".NET 8" />
-  <img src="./assets/badges/go.svg" alt="Go" />
   <img src="./assets/badges/typescript.svg" alt="TypeScript" />
   <img src="./assets/badges/nextjs.svg" alt="Next.js" />
   <img src="./assets/badges/postgresql.svg" alt="PostgreSQL" />
@@ -21,7 +19,7 @@
 
 ### Focus
 
-- **Backend Architecture** — APIs, local daemons, and distributed services in C# (.NET 8) and Go.
+- **Backend Architecture** — APIs, local daemons, and distributed services in C#.
 - **Developer Tooling & MCP** — Context-compression servers and multi-agent engineering workflows.
 - **AI & Automation** — LLM-integrated pipelines, bots, and real-time telemetry systems.
 
