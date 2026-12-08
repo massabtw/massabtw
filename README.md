@@ -8,13 +8,13 @@
 <br />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/C%23-0a0a0a?style=flat-square&logo=dotnet&logoColor=dc2626" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET_8-0a0a0a?style=flat-square&logo=dotnet&logoColor=dc2626" alt=".NET 8" />
-  <img src="https://img.shields.io/badge/Go-0a0a0a?style=flat-square&logo=go&logoColor=dc2626" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=dc2626" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=nextdotjs&logoColor=dc2626" alt="Next.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat-square&logo=postgresql&logoColor=dc2626" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-0a0a0a?style=flat-square&logo=docker&logoColor=dc2626" alt="Docker" />
+  <img src="./assets/badges/csharp.svg" alt="C#" />
+  <img src="./assets/badges/dotnet.svg" alt=".NET 8" />
+  <img src="./assets/badges/go.svg" alt="Go" />
+  <img src="./assets/badges/typescript.svg" alt="TypeScript" />
+  <img src="./assets/badges/nextjs.svg" alt="Next.js" />
+  <img src="./assets/badges/postgresql.svg" alt="PostgreSQL" />
+  <img src="./assets/badges/docker.svg" alt="Docker" />
 </div>
 
 <br />
@@ -29,6 +29,6 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/gabriel-fiandanese-de-almeida-massa/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0a0a0a?style=for-the-badge" alt="LinkedIn" />
+    <img src="./assets/badges/linkedin.svg" alt="LinkedIn" />
   </a>
 </div>
