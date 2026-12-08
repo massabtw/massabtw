@@ -1,8 +1,21 @@
 {
   "username": "massabtw",
-  "generated_at": "2026-12-08T00:50:57Z",
-  "owned_public_count": 21,
+  "generated_at": "2026-12-08T01:03:16Z",
+  "owned_public_count": 18,
   "repos": [
+    {
+      "name": "massabtw",
+      "description": "Gabriel Massa — GitHub Profile",
+      "fork": false,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "primary_language": "Python",
+      "topics": [],
+      "updated_at": "2026-12-08T00:51:55Z",
+      "pushed_at": "2026-12-08T00:51:51Z",
+      "languages": {}
+    },
     {
       "name": "synapse-twin",
       "description": "Real-Time Software Architecture Digital Twin & Schema Blast-Radius Simulator",
@@ -40,23 +53,6 @@
       }
     },
     {
-      "name": "nexus-os",
-      "description": "Sovereign AI Control Plane, Multi-Agent DAG Orchestrator, FinOps Semantic Gateway & 60fps Ecosystem Telemetry Mesh",
-      "fork": false,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "primary_language": "TypeScript",
-      "topics": [],
-      "updated_at": "2026-12-08T00:48:33Z",
-      "pushed_at": "2026-11-18T12:03:48Z",
-      "languages": {
-        "TypeScript": 549276,
-        "CSS": 3846,
-        "JavaScript": 275
-      }
-    },
-    {
       "name": "specter",
       "description": "Local Semantic Reverse-Engineering Platform, Cross-Stack Static Verifier (SQL/Dapper/C#/Next.js) & HTTP Differential Replay",
       "fork": false,
@@ -77,6 +73,23 @@
       }
     },
     {
+      "name": "nexus-os",
+      "description": "Sovereign AI Control Plane, Multi-Agent DAG Orchestrator, FinOps Semantic Gateway & 60fps Ecosystem Telemetry Mesh",
+      "fork": false,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "primary_language": "TypeScript",
+      "topics": [],
+      "updated_at": "2026-12-08T00:48:33Z",
+      "pushed_at": "2026-11-18T12:03:48Z",
+      "languages": {
+        "TypeScript": 549276,
+        "CSS": 3846,
+        "JavaScript": 275
+      }
+    },
+    {
       "name": "chronos-multiverse",
       "description": "Deterministic Distributed Systems Multiverse Engine, Causal Time-Travel Debugger & Formal Invariant Prover",
       "fork": false,
@@ -91,6 +104,21 @@
         "TypeScript": 724997,
         "CSS": 3532,
         "JavaScript": 275
+      }
+    },
+    {
+      "name": "dev-cortex-mcp",
+      "description": "Enterprise Developer Cortex: MCP Server, CLI & Local Studio for Pre-PR Audits, Polyglot Code Generation (.NET Dapper/TS), SQL Optimization & StackTrace Autopsy",
+      "fork": false,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "primary_language": "TypeScript",
+      "topics": [],
+      "updated_at": "2026-12-08T00:48:31Z",
+      "pushed_at": "2026-11-18T11:36:10Z",
+      "languages": {
+        "TypeScript": 745603
       }
     },
     {
@@ -111,21 +139,6 @@
       }
     },
     {
-      "name": "dev-cortex-mcp",
-      "description": "Enterprise Developer Cortex: MCP Server, CLI & Local Studio for Pre-PR Audits, Polyglot Code Generation (.NET Dapper/TS), SQL Optimization & StackTrace Autopsy",
-      "fork": false,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "primary_language": "TypeScript",
-      "topics": [],
-      "updated_at": "2026-12-08T00:48:31Z",
-      "pushed_at": "2026-11-18T11:36:10Z",
-      "languages": {
-        "TypeScript": 745603
-      }
-    },
-    {
       "name": "token-diet-mcp",
       "description": "Universal MCP Server & CLI for AI Agent Token Optimization and Context Compression",
       "fork": false,
@@ -138,37 +151,6 @@
       "pushed_at": "2026-12-04T18:10:51Z",
       "languages": {
         "TypeScript": 226100
-      }
-    },
-    {
-      "name": "massabtw",
-      "description": "Gabriel Massa — GitHub Profile",
-      "fork": false,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "primary_language": "",
-      "topics": [],
-      "updated_at": "2026-12-07T23:54:29Z",
-      "pushed_at": "2026-12-08T00:28:35Z",
-      "languages": {}
-    },
-    {
-      "name": "universo-isabela",
-      "description": "O Universo Cosmico da Isabela - 19 Anos",
-      "fork": false,
-      "archived": false,
-      "stars": 1,
-      "forks": 0,
-      "primary_language": "JavaScript",
-      "topics": [],
-      "updated_at": "2026-11-22T07:22:41Z",
-      "pushed_at": "2026-09-15T16:49:23Z",
-      "languages": {
-        "JavaScript": 326566,
-        "Python": 299012,
-        "CSS": 22608,
-        "HTML": 1107
       }
     },
     {
@@ -265,25 +247,6 @@
       }
     },
     {
-      "name": "portfolio-irala",
-      "description": "",
-      "fork": false,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "primary_language": "Python",
-      "topics": [],
-      "updated_at": "2026-10-03T19:21:32Z",
-      "pushed_at": "2026-10-03T19:21:28Z",
-      "languages": {
-        "Python": 299012,
-        "TypeScript": 83754,
-        "CSS": 27438,
-        "JavaScript": 18475,
-        "HTML": 1475
-      }
-    },
-    {
       "name": "NotifyHub",
       "description": "",
       "fork": false,
@@ -342,19 +305,6 @@
       "languages": {
         "C#": 7564
       }
-    },
-    {
-      "name": "banco-de-dados-compostaqui-",
-      "description": "",
-      "fork": false,
-      "archived": false,
-      "stars": 0,
-      "forks": 0,
-      "primary_language": "",
-      "topics": [],
-      "updated_at": "2025-04-13T21:59:04Z",
-      "pushed_at": "2025-04-13T21:59:01Z",
-      "languages": {}
     }
   ]
 }

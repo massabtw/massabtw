@@ -31,11 +31,6 @@ REPO_DOMAIN_MAP: dict[str, list[str]] = {
     "Data Processing & Observability": [
         "SmartBulk",
         "HealthCheck-Watcher",
-        "banco-de-dados-compostaqui-",
-    ],
-    "Web & Creative Builds": [
-        "universo-isabela",
-        "portfolio-irala",
     ],
 }
 
