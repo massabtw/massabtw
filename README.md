@@ -14,8 +14,8 @@
 <br />
 
 <div align="center">
-  <!-- Substitua pela URL do seu perfil LinkedIn -->
-  <a href="https://www.linkedin.com">
+  
+  <a href="https://www.linkedin.com/in/gabriel-fiandanese-de-almeida-massa/">
     <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" height="32" />
   </a>
 </div>
