@@ -1,8 +1,25 @@
 {
   "username": "massabtw",
-  "generated_at": "2026-12-10T21:33:24Z",
-  "owned_public_count": 18,
+  "generated_at": "2026-12-11T22:35:31Z",
+  "owned_public_count": 19,
   "repos": [
+    {
+      "name": "blunder-lab",
+      "description": "Minimalist chess post-game review, Stockfish WASM analyzer, Groq tactical coach, and blunder-to-puzzle trainer.",
+      "fork": false,
+      "archived": false,
+      "stars": 0,
+      "forks": 0,
+      "primary_language": "TypeScript",
+      "topics": [],
+      "updated_at": "2026-12-11T21:36:09Z",
+      "pushed_at": "2026-12-11T22:08:26Z",
+      "languages": {
+        "TypeScript": 149440,
+        "CSS": 836,
+        "JavaScript": 492
+      }
+    },
     {
       "name": "massabtw",
       "description": "Gabriel Massa — GitHub Profile",
@@ -13,7 +30,7 @@
       "primary_language": "Python",
       "topics": [],
       "updated_at": "2026-12-08T00:51:55Z",
-      "pushed_at": "2026-12-09T19:34:46Z",
+      "pushed_at": "2026-12-10T21:33:25Z",
       "languages": {}
     },
     {
@@ -148,9 +165,9 @@
       "primary_language": "TypeScript",
       "topics": [],
       "updated_at": "2026-12-08T00:48:30Z",
-      "pushed_at": "2026-12-08T14:18:58Z",
+      "pushed_at": "2026-12-11T21:06:39Z",
       "languages": {
-        "TypeScript": 343717
+        "TypeScript": 554518
       }
     },
     {
