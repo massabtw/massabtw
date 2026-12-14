@@ -1,21 +1,81 @@
 {
   "username": "massabtw",
-  "generated_at": "2026-12-13T20:33:10Z",
+  "generated_at": "2026-12-14T23:46:02Z",
   "owned_public_count": 19,
   "repos": [
+    {
+      "name": "token-diet-mcp",
+      "description": "Universal MCP Server & CLI for AI Agent Token Optimization and Context Compression",
+      "fork": false,
+      "archived": false,
+      "stars": 2,
+      "forks": 0,
+      "primary_language": "TypeScript",
+      "topics": [],
+      "updated_at": "2026-12-14T18:15:54Z",
+      "pushed_at": "2026-12-14T18:12:09Z",
+      "languages": {
+        "TypeScript": 645926
+      }
+    },
+    {
+      "name": "HealthCheck-Watcher",
+      "description": "",
+      "fork": false,
+      "archived": false,
+      "stars": 1,
+      "forks": 0,
+      "primary_language": "C#",
+      "topics": [],
+      "updated_at": "2026-12-14T18:10:47Z",
+      "pushed_at": "2026-05-25T18:28:30Z",
+      "languages": {
+        "C#": 4334
+      }
+    },
+    {
+      "name": "c--CryptoAPI",
+      "description": "",
+      "fork": false,
+      "archived": false,
+      "stars": 1,
+      "forks": 0,
+      "primary_language": "C#",
+      "topics": [],
+      "updated_at": "2026-12-14T18:10:46Z",
+      "pushed_at": "2026-05-20T18:26:14Z",
+      "languages": {
+        "C#": 7564
+      }
+    },
+    {
+      "name": "InventoryOrderApi",
+      "description": "",
+      "fork": false,
+      "archived": false,
+      "stars": 1,
+      "forks": 0,
+      "primary_language": "C#",
+      "topics": [],
+      "updated_at": "2026-12-14T18:10:41Z",
+      "pushed_at": "2026-07-29T18:15:07Z",
+      "languages": {
+        "C#": 25485
+      }
+    },
     {
       "name": "blunder-lab",
       "description": "Minimalist chess post-game review, Stockfish WASM analyzer, Groq tactical coach, and blunder-to-puzzle trainer.",
       "fork": false,
       "archived": false,
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "primary_language": "TypeScript",
       "topics": [],
-      "updated_at": "2026-12-11T21:36:09Z",
-      "pushed_at": "2026-12-11T22:46:31Z",
+      "updated_at": "2026-12-14T12:48:10Z",
+      "pushed_at": "2026-12-14T01:54:22Z",
       "languages": {
-        "TypeScript": 340958,
+        "TypeScript": 493362,
         "CSS": 836,
         "JavaScript": 492
       }
@@ -30,7 +90,7 @@
       "primary_language": "Python",
       "topics": [],
       "updated_at": "2026-12-08T00:51:55Z",
-      "pushed_at": "2026-12-12T21:12:30Z",
+      "pushed_at": "2026-12-13T20:33:11Z",
       "languages": {}
     },
     {
@@ -156,21 +216,6 @@
       }
     },
     {
-      "name": "token-diet-mcp",
-      "description": "Universal MCP Server & CLI for AI Agent Token Optimization and Context Compression",
-      "fork": false,
-      "archived": false,
-      "stars": 1,
-      "forks": 0,
-      "primary_language": "TypeScript",
-      "topics": [],
-      "updated_at": "2026-12-08T00:48:30Z",
-      "pushed_at": "2026-12-11T21:06:39Z",
-      "languages": {
-        "TypeScript": 554518
-      }
-    },
-    {
       "name": "controle-gastos",
       "description": "",
       "fork": false,
@@ -276,51 +321,6 @@
       "pushed_at": "2026-09-03T20:18:38Z",
       "languages": {
         "C#": 7358
-      }
-    },
-    {
-      "name": "InventoryOrderApi",
-      "description": "",
-      "fork": false,
-      "archived": false,
-      "stars": 2,
-      "forks": 0,
-      "primary_language": "C#",
-      "topics": [],
-      "updated_at": "2026-07-29T18:15:59Z",
-      "pushed_at": "2026-07-29T18:15:07Z",
-      "languages": {
-        "C#": 25485
-      }
-    },
-    {
-      "name": "HealthCheck-Watcher",
-      "description": "",
-      "fork": false,
-      "archived": false,
-      "stars": 2,
-      "forks": 0,
-      "primary_language": "C#",
-      "topics": [],
-      "updated_at": "2026-05-25T18:28:34Z",
-      "pushed_at": "2026-05-25T18:28:30Z",
-      "languages": {
-        "C#": 4334
-      }
-    },
-    {
-      "name": "c--CryptoAPI",
-      "description": "",
-      "fork": false,
-      "archived": false,
-      "stars": 2,
-      "forks": 0,
-      "primary_language": "C#",
-      "topics": [],
-      "updated_at": "2026-05-20T18:26:18Z",
-      "pushed_at": "2026-05-20T18:26:14Z",
-      "languages": {
-        "C#": 7564
       }
     }
   ]
